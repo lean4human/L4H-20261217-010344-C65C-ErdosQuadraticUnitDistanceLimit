@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010344-C65C-ErdosQuadraticUnitDistanceLimit",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "5adf24c9c5c9f1eed2633fd2216aa98e45210e623c099cfe1deea3f840f56699",
+      "source": {
+        "revision": "2a2924928991778c209f0e55893e0e3946069623",
+        "path": "README.md",
+        "sha256": "9635ab5af6a78c2b3b1c04331d38b316f08af6b782001795d765b8fc55f991ce",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Unnumbered theorem and inequalities (4) and (5), printed pp. 166–167",
+        "prior_credit": "Erdős combines the Lenz lower construction with an Erdős–Stone upper bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $d\\ge4$, put $p=\\lfloor d/2\\rfloor$. Then $$\\lim_{n\\to\\infty}\\frac{f_d(n)}{n^2}=\\frac{p-1}{2p}.$$",
+          "title": "Erdős’s leading limit for unit distances in dimension at least four",
+          "value": "This states the full density limit, including both directions of convergence."
+        },
+        "zh": {
+          "statement": "对每个整数 $d\\ge4$，令 $p=\\lfloor d/2\\rfloor$。则 $$\\lim_{n\\to\\infty}\\frac{f_d(n)}{n^2}=\\frac{p-1}{2p}$$。",
+          "title": "至少四维空间中单位距离数的 Erdős 主项极限",
+          "value": "目标刻画单位距离数除以点数平方后从上下两个方向收敛的完整结论。"
+        }
+      }
+    }
+  }
 }
